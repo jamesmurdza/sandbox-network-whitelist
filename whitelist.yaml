@@ -122,6 +122,14 @@ tailscale:
   - tailscale.com
   - "*.tailscale.com"
 
+# Netlify
+netlify:
+  - netlify.com
+  - "*.netlify.com"
+  - netlify.app
+  - "*.netlify.app"
+  - api.netlify.com
+
 # Daytona
 daytona:
   - app.daytona.io
