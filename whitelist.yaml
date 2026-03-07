@@ -54,7 +54,23 @@ debian_repos:
 # CDN and Content Delivery
 cdn_services:
   - fastly.com
+
+cloudflare:
   - cloudflare.com
+  - "*.cloudflare.com"
+  - cloudflare-dns.com
+  - cloudflare-ipfs.com
+  - cloudflareinsights.com
+  - cdnjs.cloudflare.com
+  - api.cloudflare.com
+  - dash.cloudflare.com
+  - developers.cloudflare.com
+  - workers.dev
+  - "*.workers.dev"
+  - pages.dev
+  - "*.pages.dev"
+  - r2.cloudflarestorage.com
+  - "*.r2.cloudflarestorage.com"
 
 js_cdns:
   - unpkg.com
